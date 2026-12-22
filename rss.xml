@@ -6,7 +6,39 @@
 <description>Alertas consolidados de ciberataques, ransomware, DDoS e fugas de dados envolvendo entidades portuguesas, a partir de fontes públicas de threat intelligence e imprensa. Informação não verificada.</description>
 <language>pt-PT</language>
 <atom:link href="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 12:29:33 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:47:27 GMT</lastBuildDate>
+<item>
+<title>CGD retoma operações nas agências após ataque e afasta impacto no património</title>
+<link>https://tugatech.com.pt/t96257-cgd-retoma-operacoes-nas-agencias-apos-ataque-e-afasta-impacto-no-patrimonio</link>
+<description>[TugaTech] A Caixa Geral de Depósitos (CGD) comunicou a retoma progressiva dos seus serviços na sequência do ciberataque que atingiu a instituição. Numa atualização publicada no LinkedIn, o banco indica que a generalidade das operações bancárias já pode ser realizada nas agências e assegura que o património dos clientes não foi afetado.Que serviços da CGD já estão disponíveis para os clientes?Os clientes da Caixa Geral de Depósitos já conseguem efetuar a maior parte das operações bancárias ao balcão, depois ...</description>
+<source url="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml">TugaTech</source>
+<guid isPermaLink="false">t:fb6dcb6110727309</guid>
+<pubDate>Tue, 22 Dec 2026 13:47:27 GMT</pubDate>
+</item>
+<item>
+<title>Dominios.pt sofre ciberataque com acesso a dados pessoais e tickets desde 21 de outubro</title>
+<link>https://tugatech.com.pt/t96254-dominios-pt-sofre-ciberataque-com-acesso-a-dados-pessoais-e-tickets-desde-21-de-outubro</link>
+<description>[TugaTech] A Dominios.pt comunicou aos clientes que foi alvo de um ciberataque com acesso e extração de dados pessoais. A tecnológica portuguesa, especializada no registo de domínios e alojamento de websites, indicou que o incidente já foi contido e motivou a reposição de todas as palavras-passe.Que dados dos clientes da Dominios.pt foram afetados?De acordo com o comunicado da Dominios.pt, o incidente de segurança que atingiu os sistemas da empresa permitiu aceder e extrair dados de identificação e de contacto, ...</description>
+<source url="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml">TugaTech</source>
+<guid isPermaLink="false">t:effa67dae0de57b8</guid>
+<pubDate>Tue, 22 Dec 2026 13:10:46 GMT</pubDate>
+</item>
+<item>
+<title>Dominios.pt alvo de ciberataque: dados dos clientes foram acedidos e extraídos</title>
+<link>https://pplware.sapo.pt/internet/seguranca/dominios-pt-alvo-de-ciberataque-dados-dos-clientes-foram-acedidos-e-extraidos/</link>
+<description>[Pplware] A Dominios.pt foi alvo de um ciberataque que permitiu o acesso e a extração de dados dos seus clientes. A informação foi confirmada pela empresa, na sequência de um incidente de segurança que afetou os seus sistemas. De acordo com a informação divulgada, os dados poderão incluir identificadores, nomes próprios, apelidos, endereços de e-mail, moradas, […]</description>
+<source url="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml">Pplware</source>
+<guid isPermaLink="false">t:b5f12790bc41c6d0</guid>
+<pubDate>Tue, 22 Dec 2026 13:08:17 GMT</pubDate>
+</item>
+<item>
+<title>CGD confirma: “património dos clientes não foi afetado”</title>
+<link>https://pplware.sapo.pt/internet/cgd-confirma-patrimonio-dos-clientes-nao-foi-afetado/</link>
+<description>[Pplware] A Caixa Geral de Depósitos (CGD) está a recuperar progressivamente a normalidade dos seus serviços, na sequência do ciberataque que afetou recentemente os sistemas do banco. Segundo a mais recente informação divulgada pela instituição, a generalidade das operações bancárias já pode ser realizada nas agências, permitindo reforçar a capacidade de atendimento e resposta aos clientes. […]</description>
+<source url="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml">Pplware</source>
+<guid isPermaLink="false">t:79b73acc7dcb8d58</guid>
+<pubDate>Tue, 22 Dec 2026 12:32:40 GMT</pubDate>
+</item>
 <item>
 <title>ICP Logística By the gentlemen</title>
 <link>https://www.ransomlook.io//group/the%20gentlemen</link>
