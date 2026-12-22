@@ -6,7 +6,23 @@
 <description>Alertas consolidados de ciberataques, ransomware, DDoS e fugas de dados envolvendo entidades portuguesas, a partir de fontes públicas de threat intelligence e imprensa. Informação não verificada.</description>
 <language>pt-PT</language>
 <atom:link href="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 13:47:27 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:58:51 GMT</lastBuildDate>
+<item>
+<title>Ataques.pt reúne ciberataques confirmados em Portugal</title>
+<link>https://tugatech.com.pt/t96261-ataques-pt-reune-ciberataques-confirmados-em-portugal</link>
+<description>[TugaTech] O Ataques.pt centraliza o registo de ciberataques confirmados em Portugal e identifica as entidades afetadas com base em critérios estritos de verificação pública. Este projeto pessoal e independente, disponível no portal Ataques.pt, é uma valiosa ajuda para identificar rapidamente quais as entidades que foram afetadas por um ataque informático, bem como manter sob olho as informações desses ataques.Que critérios definem a entrada de um incidente no Ataques.pt?O Ataques.pt regista apenas incidentes ...</description>
+<source url="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml">TugaTech</source>
+<guid isPermaLink="false">t:d7cdb34136da3310</guid>
+<pubDate>Tue, 22 Dec 2026 17:58:51 GMT</pubDate>
+</item>
+<item>
+<title>Portugal mantém IA nos serviços públicos e promete mais cibersegurança após ataque à CGD</title>
+<link>https://tugatech.com.pt/t96260-portugal-mantem-ia-nos-servicos-publicos-e-promete-mais-ciberseguranca-apos-ataque-a-cgd</link>
+<description>[TugaTech] A digitalização dos serviços públicos em Portugal, com integração de Inteligência Artificial (IA) no licenciamento e na renovação de documentos, vai avançar apesar do ciberataque à Caixa Geral de Depósitos (CGD). Segundo o ECO, o Governo garante que a modernização terá um reforço equivalente ou superior em cibersegurança.As declarações foram prestadas esta terça-feira, 22 de dezembro de 2026, por Gonçalo Matias, ministro Adjunto e da Reforma do Estado, um dia depois do ataque informático à CGD. ...</description>
+<source url="https://inovantis-ai.github.io/pt-cyber-radar/rss.xml">TugaTech</source>
+<guid isPermaLink="false">t:acfdf21e628cdf72</guid>
+<pubDate>Tue, 22 Dec 2026 17:49:45 GMT</pubDate>
+</item>
 <item>
 <title>CGD retoma operações nas agências após ataque e afasta impacto no património</title>
 <link>https://tugatech.com.pt/t96257-cgd-retoma-operacoes-nas-agencias-apos-ataque-e-afasta-impacto-no-patrimonio</link>
